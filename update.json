@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "versionCode": 15,
-  "versionName": "1.0.2",
+  "versionCode": 16,
+  "versionName": "2.0.1",
   "published": true,
-  "apkUrl": "https://github.com/harbinet-ops/TK-Muzik-Guncelleme/releases/download/v1.0.2-build-15/TK-Muzik-1.0.2-build-15.apk",
-  "sha256": "b12bd30054aa95a7159dbec6cd6c81939a3ca48f97f84fb055188fcdf0b6b69a",
-  "sizeBytes": 4815771,
-  "notes": "Şarkı ve sanatçı sıralama iyileştirmeleri."
+  "apkUrl": "https://github.com/harbinet-ops/TK-Muzik-Guncelleme/releases/download/v2.0.1/TK-Muzik-2.0.1.apk",
+  "sha256": "0d5e2edd83d813fb90987e63c6b3fec1786bd865b28fb268dc2cd46f0f307e41",
+  "sizeBytes": 4824059,
+  "notes": "Yeni hareketli temalar, dinamik renkler ve geniş oynatma ekranı."
 }
