@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "versionCode": 16,
-  "versionName": "2.0.1",
+  "versionCode": 20,
+  "versionName": "2.0.5",
   "published": true,
-  "apkUrl": "https://github.com/harbinet-ops/TK-Muzik-Guncelleme/releases/download/v2.0.1/TK-Muzik-2.0.1.apk",
-  "sha256": "0d5e2edd83d813fb90987e63c6b3fec1786bd865b28fb268dc2cd46f0f307e41",
-  "sizeBytes": 4824059,
-  "notes": "Yeni hareketli temalar, dinamik renkler ve geniş oynatma ekranı."
+  "apkUrl": "https://github.com/harbinet-ops/TK-Muzik-Guncelleme/releases/download/v2.0.5/TK-Muzik-2.0.5.apk",
+  "sha256": "f894626dce89aa61e3da7a2138ef310fd2ba621f94536e71d521e660f9dd14eb",
+  "sizeBytes": 4850367,
+  "notes": "Ritim Uygula düğmesi; seçili Spektrum, Halka veya Dalga ana ekran ve geniş oynatıcıya yansır. Albüm kapağına dönüş ve kalıcı tercih."
 }
